@@ -1,0 +1,116 @@
+{
+  "numeric_feat": [
+    "plan_days_per_week",
+    "guest_passes_issued",
+    "n_renewals",
+    "tenure_months",
+    "visits_per_month",
+    "visit_utilization_ratio",
+    "n_services_used",
+    "extra_hours_per_month",
+    "ltv_per_month"
+  ],
+  "perspectives": {
+    "value": [
+      "ltv_per_month",
+      "n_renewals",
+      "tenure_months",
+      "plan_days_per_week"
+    ],
+    "behavior": [
+      "visits_per_month",
+      "visit_utilization_ratio",
+      "n_services_used",
+      "extra_hours_per_month",
+      "guest_passes_issued"
+    ]
+  },
+  "categorical_feat": [
+    "gender",
+    "industry",
+    "country",
+    "is_team_account",
+    "plan_tier",
+    "uses_meeting_rooms",
+    "uses_event_space",
+    "uses_guest_passes",
+    "uses_print",
+    "uses_mail_handling",
+    "uses_phone_booths",
+    "uses_day_passes",
+    "uses_storage",
+    "uses_bike_locker"
+  ],
+  "segment_names": {
+    "0": "New & disengaged",
+    "1": "Flexible regulars",
+    "2": "Dormant loyalists",
+    "3": "Flexible service hosts",
+    "4": "Engaged premium"
+  },
+  "segment_colors": {
+    "New & disengaged": "#1b9e77",
+    "Flexible regulars": "#d95f02",
+    "Dormant loyalists": "#7570b3",
+    "Flexible service hosts": "#e7298a",
+    "Engaged premium": "#66a61e"
+  },
+  "value_segments": [
+    "New basic",
+    "Established flexible",
+    "New premium",
+    "Loyal premium"
+  ],
+  "behavior_segments": [
+    "Low engagement",
+    "Regular desk users",
+    "Service-intensive"
+  ],
+  "segment_descriptions": {
+    "New & disengaged": "Recent members (about 2 months) on hot desk and flex plans of 2 days per week, using about 30% of their entitlement. Action: activation and onboarding.",
+    "Flexible regulars": "Flex and hot desk members with about 10 months and one renewal, using 85% of their 3-day plans, without extra services. Action: upsell to plans with more days.",
+    "Dormant loyalists": "Long-standing members (about 26 months) on 5-day premium plans who barely visit (5% of the entitlement) but use mail handling and storage. Action: retention and virtual-office offer.",
+    "Flexible service hosts": "Members on basic plans who use meeting rooms, event spaces and guest passes intensively and pay more than twice the flexible regulars. Action: service bundles.",
+    "Engaged premium": "Full-time, dedicated desk and private-office members with about 24 months, 17 visits per month and the highest value. Action: loyalty benefits and account management."
+  },
+  "pca_explained_variance": [
+    0.4067942317078037,
+    0.2005074896059074,
+    0.14480347419724485
+  ],
+  "pca_loadings": {
+    "PC1": {
+      "plan_days_per_week": 0.351,
+      "guest_passes_issued": 0.302,
+      "n_renewals": 0.329,
+      "tenure_months": 0.377,
+      "visits_per_month": 0.249,
+      "visit_utilization_ratio": 0.108,
+      "n_services_used": 0.419,
+      "extra_hours_per_month": 0.331,
+      "ltv_per_month": 0.42
+    },
+    "PC2": {
+      "plan_days_per_week": -0.315,
+      "guest_passes_issued": 0.056,
+      "n_renewals": -0.109,
+      "tenure_months": -0.18,
+      "visits_per_month": 0.566,
+      "visit_utilization_ratio": 0.682,
+      "n_services_used": 0.104,
+      "extra_hours_per_month": 0.095,
+      "ltv_per_month": -0.22
+    },
+    "PC3": {
+      "plan_days_per_week": -0.31,
+      "guest_passes_issued": 0.465,
+      "n_renewals": -0.411,
+      "tenure_months": -0.299,
+      "visits_per_month": -0.221,
+      "visit_utilization_ratio": -0.239,
+      "n_services_used": 0.268,
+      "extra_hours_per_month": 0.5,
+      "ltv_per_month": 0.045
+    }
+  }
+}
