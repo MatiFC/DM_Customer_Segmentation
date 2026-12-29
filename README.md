@@ -13,6 +13,7 @@ The project follows the CRISP-DM methodology, covering business understanding, d
 ├── Group03_EDA_Bonus_Code.ipynb           # EDA Bonus
 ├── Group03_Clustering_Code.ipynb          # EDA and Clustering
 ├── Group03_Clustering_Bonus_Code.ipynb    # Clustering Bonus
+├── Group03_Clustering_Report.pdf          # Report
 ├── fall2627_env.yml                       # Dependencies
 └── README.md
 ```
